@@ -12,5 +12,6 @@ I'm Koner, a student developer focused on contributing to open-source projects, 
 ![Kotlin](https://img.shields.io/badge/kotlin-%237F52FF.svg?style=for-the-badge&logo=kotlin&logoColor=white)
 
 ## 📈 GitHub Stats
+![Profile views](https://komarev.com/ghpvc/?username=KonerDev&color=00C357&style=for-the-badge)
+
 ![GitHub stats](https://github-readme-stats-one-bice.vercel.app/api?username=KonerDev&hide_border=true&icon_color=00C357&title_color=00C357&bg_color=273341&text_color=FFFFFF&show_icons=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR)
-![Profile views](https://komarev.com/ghpvc/?username=KonerDev&color=00C357)
